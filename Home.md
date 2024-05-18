@@ -1,4 +1,4 @@
-# Lighthouse report
+# Lighthouse report (desktop and mobile)
 ![Screenshot 2024-05-18 at 22 32 41](https://github.com/MariiaPodhorna/accessibility-training/assets/136713587/0b5b5a9c-e1c4-4a6b-9f5f-003504c55eed)
 
 ## 1) Names and labels
