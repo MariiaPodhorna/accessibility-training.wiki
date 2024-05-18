@@ -18,3 +18,10 @@ In provided example, missed landmarks that are used to properly identify the var
 
 ## 5) Additional items to manually check 
 ![Screenshot 2024-05-18 at 22 43 04](https://github.com/MariiaPodhorna/accessibility-training/assets/136713587/a215e469-4c8c-45a1-93c7-5b036acda35a)
+
+# Checklist with success criteria
+
+* Images, image buttons, and image map hot spots have appropriate, equivalent alternative text.
+* Inputs have associated text labels.
+* Links must have discernible text
+* Select element must have an accessible name (label with `for` tag) 
