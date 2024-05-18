@@ -38,6 +38,30 @@ In provided example, missed landmarks that are used to properly identify the var
 ### mobile
 ![Screenshot 2024-05-18 at 23 24 48](https://github.com/MariiaPodhorna/accessibility-training/assets/136713587/26023325-158a-4356-93ce-6965da27f445)
 
+# axe DevTools report
+
+### desktop
+![Screenshot 2024-05-18 at 23 32 16](https://github.com/MariiaPodhorna/accessibility-training/assets/136713587/688e6861-dd35-4e83-a4da-78513b08556d)
+
+## 1) Elements must meet minimum color contrast ratio thresholds (9 issues)
+![Screenshot 2024-05-18 at 23 34 23](https://github.com/MariiaPodhorna/accessibility-training/assets/136713587/a6f1fe0d-fee3-4822-9c6b-806fbf83afba)
+
+## 2) html element must have a lang attribute (1 issue)
+![Screenshot 2024-05-18 at 23 35 38](https://github.com/MariiaPodhorna/accessibility-training/assets/136713587/d0f959a1-d69f-4a51-bf89-04c5cef83cf8)
+
+## 3) Images must have alternate text (7 issues)
+![Screenshot 2024-05-18 at 23 36 35](https://github.com/MariiaPodhorna/accessibility-training/assets/136713587/a002c4b1-84c2-43f2-8eee-f82c1ba81ad5)
+
+## 4) Form elements must have labels (2 issues)
+![Screenshot 2024-05-18 at 23 37 43](https://github.com/MariiaPodhorna/accessibility-training/assets/136713587/4466c496-aa51-47ce-92c0-560f28a2662f)
+
+## 5) Links must have discernible text (1 issue)
+
+![Screenshot 2024-05-18 at 23 38 42](https://github.com/MariiaPodhorna/accessibility-training/assets/136713587/011a4859-974a-428f-b877-feb33f01af71)
+
+## 6) Select element must have an accessible name (1 issue)
+![Screenshot 2024-05-18 at 23 39 41](https://github.com/MariiaPodhorna/accessibility-training/assets/136713587/8110aeb9-b276-427c-b728-201a65b63610)
+
 # Checklist with success criteria
 
 * Images, image buttons, and image map hot spots have appropriate, equivalent alternative text.
