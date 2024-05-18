@@ -62,6 +62,11 @@ In provided example, missed landmarks that are used to properly identify the var
 ## 6) Select element must have an accessible name (1 issue)
 ![Screenshot 2024-05-18 at 23 39 41](https://github.com/MariiaPodhorna/accessibility-training/assets/136713587/8110aeb9-b276-427c-b728-201a65b63610)
 
+### mobile (the same report that for desktop plus one error)
+
+## 1) Buttons must have discernible text (1 issue)
+![Screenshot 2024-05-18 at 23 42 53](https://github.com/MariiaPodhorna/accessibility-training/assets/136713587/ab893062-9672-4f58-807a-a7055d7730db)
+
 # Checklist with success criteria
 
 * Images, image buttons, and image map hot spots have appropriate, equivalent alternative text.
