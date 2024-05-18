@@ -19,7 +19,8 @@ In provided example, missed landmarks that are used to properly identify the var
 ## 5) Additional items to manually check 
 ![Screenshot 2024-05-18 at 22 43 04](https://github.com/MariiaPodhorna/accessibility-training/assets/136713587/a215e469-4c8c-45a1-93c7-5b036acda35a)
 
-# WAVE report (desktop)
+# WAVE report 
+### desktop
 
 
 ![Screenshot 2024-05-18 at 23 15 53](https://github.com/MariiaPodhorna/accessibility-training/assets/136713587/42ac81ce-9421-453e-97ea-c32f2575dd1f)
@@ -34,6 +35,8 @@ In provided example, missed landmarks that are used to properly identify the var
 ![Screenshot 2024-05-18 at 23 18 11](https://github.com/MariiaPodhorna/accessibility-training/assets/136713587/79c397a4-0750-451b-b6eb-0018349dc3f9)
 ![Screenshot 2024-05-18 at 23 17 41](https://github.com/MariiaPodhorna/accessibility-training/assets/136713587/dd817ad1-7d02-46b8-b52e-181fea9bee82)
 
+### mobile
+![Screenshot 2024-05-18 at 23 24 48](https://github.com/MariiaPodhorna/accessibility-training/assets/136713587/26023325-158a-4356-93ce-6965da27f445)
 
 # Checklist with success criteria
 
