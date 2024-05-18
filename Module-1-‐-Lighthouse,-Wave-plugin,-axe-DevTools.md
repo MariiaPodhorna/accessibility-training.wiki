@@ -45,5 +45,5 @@ In provided example, missed landmarks that are used to properly identify the var
 * Links must have discernible text
 * Select element must have an accessible name (label with `for` tag) 
 * Text and images of text have a contrast ratio of at least 4.5:1.
-* <html> element must have a lang attribute
+* html element must have a lang attribute
 * Page must have means to bypass repeated blocks (Landmarks SHOULD be used to designate pre-defined parts of the layout such as the main content section.)
