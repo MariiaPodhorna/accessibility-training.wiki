@@ -24,6 +24,8 @@ In provided example, missed landmarks that are used to properly identify the var
 
 ![Screenshot 2024-05-18 at 23 15 53](https://github.com/MariiaPodhorna/accessibility-training/assets/136713587/42ac81ce-9421-453e-97ea-c32f2575dd1f)
 
+
+
 # Checklist with success criteria
 
 * Images, image buttons, and image map hot spots have appropriate, equivalent alternative text.
