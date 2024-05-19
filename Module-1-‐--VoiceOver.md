@@ -26,7 +26,7 @@ to close this modal only with keyboard also not possible:
 6) No alt text for images, buttons not accessible from the keyboard
 ![Screenshot 2024-05-19 at 21 23 13](https://github.com/MariiaPodhorna/accessibility-training/assets/136713587/118f4465-47ba-4881-9bc2-e0058a3897c6)
 
-7) 
+7) No labels for inputs, only with VoiceOver it is impossible to understand the purpose of each field
 ![Screenshot 2024-05-19 at 21 25 03](https://github.com/MariiaPodhorna/accessibility-training/assets/136713587/6dc2ce96-ecf9-4f92-b857-6831eeded4c7)
 <img width="649" alt="Screenshot 2024-05-19 at 22 23 54" src="https://github.com/MariiaPodhorna/accessibility-training/assets/136713587/0fa068cf-0c39-4ee4-a653-94dd52142606">
 
