@@ -38,3 +38,11 @@ the same issues that exist for desktop plus:
 
 ## 1) Menu button doesn’t have any description
 ![Screenshot 2024-05-19 at 22 35 05](https://github.com/MariiaPodhorna/accessibility-training/assets/136713587/4a2fac7e-96c4-4d06-9536-c0888c3560a1)
+
+# Checklist with success criteria
+
+* Images, image buttons, and image map hot spots have appropriate, equivalent alternative text.
+* Inputs have associated text labels.
+* Links must have discernible text
+* Select element must have an accessible name (label with `for` tag) 
+* It is necessary to use semantic tags - to give the screen reader the necessary context, help to understand the content of the site (header, nav, main, footer, section, ets)
